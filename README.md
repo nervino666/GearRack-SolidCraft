@@ -69,7 +69,7 @@ Nella scheda **Model**, gruppo **GearRack**, compaiono i comandi, uno per ogni t
 Ognuno apre una finestra con i suoi campi, divisi in sezioni.
 
 1. Scegli il comando del pezzo che ti serve.
-2. Imposta modulo, numero di denti e le altre misure. 
+2. Imposta modulo, numero di denti e le altre misure.
 3. Con la casella **Preview** il pezzo compare mentre cambi i valori. Di default l'anteprima è
    **veloce**: taglia un solo vano per ruota, per vedere misure e posizioni in pochi istanti. Spunta
    **Anteprima completa** per vedere tutti i denti.
