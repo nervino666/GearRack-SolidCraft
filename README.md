@@ -49,7 +49,7 @@ Anche installato così, il plug-in si aggiorna online con il comando **Aggiorna*
 Nella scheda **Model**, gruppo **GearRack**, c'è il comando **Aggiorna**:
 
 1. Premi **Aggiorna**: si apre una piccola finestra. In alto compare se su GitHub c'è una versione
-   più recente, per esempio *"Disponibile GearRack 1.2.1 (ora hai la 1.2.0)"*, oppure *"Hai già
+   più recente, per esempio *"Disponibile GearRack 1.2.2 (ora hai la 1.2.1)"*, oppure *"Hai già
    l'ultima versione"*.
 2. Se c'è una nuova versione, spunta **Installa la nuova versione** e premi **Esegui**.
 3. Chiudi e riapri la finestra di GearRack: ora usi la nuova versione.
@@ -73,8 +73,7 @@ Ognuno apre una finestra con i suoi campi, divisi in sezioni.
 3. Con la casella **Preview** il pezzo compare mentre cambi i valori. Di default l'anteprima è
    **veloce**: taglia un solo vano per ruota, per vedere misure e posizioni in pochi istanti. Spunta
    **Anteprima completa** per vedere tutti i denti.
-4. Premi **Esegui**. Durante il calcolo la finestra di avanzamento mostra la fase e la
-   **percentuale**, per esempio "Portatreno disco - 40%".
+4. Premi **Esegui**.
 5. Controlla il risultato e poi esporta in **STL** o **3MF** per la stampa.
 
 ### I comandi
