@@ -31,9 +31,9 @@ per mostrare cosa si ottiene in ogni scheda.*
    Nervino666/GearRack-SolidCraft
    ```
 
-4. La schermata di conferma mostra cosa chiede il plug-in: comandi di modellazione e di misura,
-   più il gruppo **plugin**, che serve solo al comando *Aggiorna* per installare la nuova
-   versione. Il plug-in **non accede a file né alla rete**. Premi **Install**.
+4. La schermata di conferma mostra cosa chiede il plug-in: solo comandi di modellazione e di
+   misura. Il plug-in **non accede a file né alla rete** e non chiede altri permessi.
+   Premi **Install**.
 
 ### Dal file .zip
 
@@ -42,20 +42,13 @@ per mostrare cosa si ottiene in ogni scheda.*
 2. In SolidCraft vai in **Preferences › Plugins › Install plugin...** e scegli il file `.zip`.
 3. Conferma i permessi con **Install**.
 
-Anche installato così, il plug-in si aggiorna online con il comando **Aggiorna**.
-
 ### Aggiornamento online
 
-Nella scheda **Model**, gruppo **GearRack**, c'è il comando **Aggiorna**:
-
-1. Premi **Aggiorna**: si apre una piccola finestra. In alto compare se su GitHub c'è una versione
-   più recente, per esempio *"Disponibile GearRack 1.2.2 (ora hai la 1.2.1)"*, oppure *"Hai già
-   l'ultima versione"*.
-2. Se c'è una nuova versione, spunta **Installa la nuova versione** e premi **Esegui**.
-3. Chiudi e riapri la finestra di GearRack: ora usi la nuova versione.
-
-È SolidCraft a scaricare il pacchetto dalla pagina Releases di questo progetto; il plug-in gli
-chiede solo di farlo. Il comando c'è dalla versione 1.2.0.
+Dalla versione 1.2.3 l'aggiornamento lo gestisce **SolidCraft** stesso: controlla la pagina
+Releases di questo progetto e, quando c'è una versione più recente, ti propone di installarla
+(**Preferences › Plugins**). Non serve nessun comando del plug-in e non servono permessi.
+Se il plug-in lo hai installato con una versione precedente, installa una volta la nuova
+dalla pagina **Releases**: da lì in poi si aggiorna da solo.
 
 ### Disinstallare
 
@@ -80,15 +73,14 @@ Ognuno apre una finestra con i suoi campi, divisi in sezioni.
 
 | Comando | Cosa crea |
 |---|---|
-| **Diritto** | Ingranaggio a denti diritti; anche **a gradini** (una seconda ruota sopra la prima, in un solo pezzo). |
+| **Diritto** | Ingranaggio a denti diritti; anche **a gradini** (una seconda ruota sopra la prima, in un solo pezzo) e con **ruota accoppiata** in presa (campo *Denti ruota accoppiata*; interasse e fase calcolati, pezzo separato). |
 | **Elicoidale** | Elica singola o **doppia a V** (spina di pesce), destra o sinistra, con l'eventuale ruota accoppiata in presa. |
 | **Interno** | Corona a dentatura interna (con fondello se indichi un foro) e il pignone coniugato in presa. |
 | **Conico** | Coppia conica con qualsiasi angolo tra gli assi, a denti diritti. |
 | **Planetario** | Sole, pianeti, corona e portatreno con i perni, tutti in fase. I denti del sole seguono corona e pianeti: sole = corona − 2 × pianeta. |
 | **Vite senza fine** | Vite (1-4 principi, destra o sinistra) e ruota elicoidale; albero integrato con foro motore a D. |
-| **Differenziale** | Planetari, satelliti, perno a croce, contenitore in due metà con flangia e viti, e corona d'ingresso (diritta, elicoidale o a spina di pesce) con il suo pignone. |
+| **Differenziale** | Planetari, satelliti, perno a croce, contenitore in due metà con flangia e viti, e **corona d'ingresso** a scelta (*Tipo di corona*): **cilindrica** (diritta, elicoidale o a spina di pesce, sulla flangia), **conica** a denti diritti (anche in un solo pezzo con il contenitore) oppure **puleggia GTX** per cinghia dentata, con puleggia motore e cinghia. Con campi per le **tolleranze** (gioco tra i denti, gioco di cave e cinghia). |
 | **Cremagliera** | Cremagliera semplice o doppia, con il pignone in presa. |
-| **Aggiorna** | Controlla e installa l'ultima versione da GitHub. |
 
 | Elicoidale (singola, sinistra, doppia a V) | Corona interna e pignone |
 |---|---|
@@ -142,9 +134,11 @@ Nel gruppo **Portatreno** del comando Planetario:
 - Il risultato non è parametrico nella cronologia: per cambiare misure si rilancia il comando.
 - Ogni comando ha al massimo 30 secondi e 256 chiamate a SolidCraft (limiti di SolidCraft): pezzi
   con moltissimi denti larghi ed elicoidali possono superarli.
-- Differenziale: per ora la corona d'ingresso è solo cilindrica (niente corona conica né puleggia
-  per cinghia, che in Rhino ci sono); niente smusso di stampa.
-- Coppia conica a spirale e a spina di pesce: nella versione per Rhino, non ancora in questa.
+- Differenziale: la corona conica ha solo denti diritti, e la cinghia della corona GTX è liscia
+  (senza denti); niente smusso di stampa. La corona conica impiega parecchio (decine di secondi):
+  è normale.
+- Coppia conica a spirale e a spina di pesce, e corona conica a spirale: nella versione per Rhino,
+  non ancora in questa.
 - La vite ha il filetto a fianchi diritti nella sezione assiale; la ruota è un'elicoidale
   cilindrica (non globoidale): va bene per la stampa 3D.
 
