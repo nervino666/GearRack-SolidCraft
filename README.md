@@ -6,7 +6,7 @@ senza fine, differenziali e cremagliere. Profilo a **evolvente esatto**, foro al
 mozzi con grani, sedi per cuscinetti.
 
 Autore: Nervino666 · Licenza: [Apache 2.0](LICENSE) · Per SolidCraft 0.61 o successivo, Windows.
-Esiste anche la versione per Rhinoceros: [GearRack](https://github.com/Nervino666/GearRack).
+Esiste anche la versione per Rhinoceros: [GearRack-Rhinoceros](https://github.com/Nervino666/GearRack-Rhinoceros).
 
 ![Coppia di ingranaggi diritti (schema)](immagini/gearrack-diritto.png)
 
